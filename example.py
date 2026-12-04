@@ -15,7 +15,7 @@ total = python + sql + statistics
 average = total / 3
 
 # Calculate grade
-if average >= 90:
+if average > 95:
     grade = "A"
 elif average >= 75:
     grade = "B"
